@@ -1,4 +1,4 @@
-# PixiMobile V26.09
+# PixiMobile V26.12.0 (Dezember 2026)
 
 Alte Pixi Version entfernen aus dem Repo
 
