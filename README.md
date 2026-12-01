@@ -2,16 +2,15 @@
 
 Alte Pixi Version entfernen aus dem Repo
 
-Neue Version herunterladen mit Anpassung des Links > https://releases.pixi.eu/mobile/android/com.pixi.mobile.26.9.0.apk
+Neue Version herunterladen mit Anpassung des Links > https://releases.pixi.eu/mobile/android/com.pixi.mobile.26.12.0.apk
 
 Via GitHub Desktop ins Repository fetchen
 
 Überprüfen im Repository
 
-Have Fun
-
 
 Lukas 02.09 2026 08:52
+Simon 01.12.2026 10:15 - Version 26.12.0
 
 
 Nachtrag .gitignore
